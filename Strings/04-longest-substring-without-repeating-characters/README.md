@@ -2,6 +2,10 @@
 
 `Strings` · `Medium` · [LeetCode #3](https://leetcode.com/problems/longest-substring-without-repeating-characters/) · **Pattern: Sliding window + last-seen position**
 
+[![Longest Substring Without Repeating Characters: the lesson, from brute force to optimal](https://img.youtube.com/vi/4_36ApclAkA/maxresdefault.jpg)](https://youtu.be/4_36ApclAkA)
+
+▶ **[Watch the lesson](https://youtu.be/4_36ApclAkA)** · Quick version: **[Short](https://youtube.com/shorts/W65rrXNUNXY)**
+
 > **One-liner:** grow the window one character at a time with `right`. If `currentChar` already appears inside the window, jump `left` just past its last copy, using `Math.max` so `left` never moves back. `maxLength` keeps the widest window seen.
 
 ## Problem
