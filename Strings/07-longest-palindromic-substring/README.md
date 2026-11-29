@@ -96,7 +96,7 @@ Expanding around every center compares the same letters again and again: on `"aa
 4. **Move the edge:** if the palindrome at `i` reaches past `right`, it becomes the new `center` and `right`.
 5. **Keep the best:** the largest `radius` and its center. In `s`, that palindrome starts at `(bestCenter − maxLength) / 2`.
 
-On `"abcbcbabc"`, the `b` at index 3 grows to `"abcbcba"`, the rightmost palindrome so far. The next letter, the `c` at index 4, mirrors the `c` at index 2, whose palindrome `"bcb"` lies fully inside, so it gets `"cbc"` for free: one check past it fails, and nothing else is compared. The `a` at index 6 mirrors the `a` at index 0, which touches the big palindrome's left edge, so it only knows `"a"`. It expands past the edge and finds `"cbabc"`. The answer is `"abcbcba"`.
+On `"abcbcbabc"`, the `b` at index 3 grows to `"abcbcba"`, the rightmost palindrome so far. The next letter, the `c` at index 4, mirrors the `c` at index 2, whose palindrome `"bcb"` lies fully inside, so it gets the same `"bcb"` around itself (indexes 3–5) for free: one check past it fails, and nothing else is compared. The `a` at index 6 mirrors the `a` at index 0, which touches the big palindrome's left edge, so it only knows `"a"`. It expands past the edge and finds `"cbabc"`. The answer is `"abcbcba"`.
 
 ## Why it works
 
