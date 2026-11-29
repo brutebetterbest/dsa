@@ -2,6 +2,10 @@
 
 `Strings` · `Easy` · [LeetCode #14](https://leetcode.com/problems/longest-common-prefix/) · **Pattern: Shrinking prefix length**
 
+[![Longest Common Prefix: the lesson, from brute force to optimal](https://img.youtube.com/vi/hIPiT7yqBK4/maxresdefault.jpg)](https://youtu.be/hIPiT7yqBK4)
+
+▶ **[Watch the lesson](https://youtu.be/hIPiT7yqBK4)** · Quick version: **[Short](https://youtube.com/shorts/2Vlh0uLTl0c)**
+
 > **One-liner:** the answer is a prefix of `strs[0]`. Keep `prefixLength`, how much of it every string so far shares. For each next string, count the `matched` leading characters (never past `prefixLength`), set `prefixLength = matched`, and return `""` as soon as it reaches `0`.
 
 ## Problem
