@@ -2,6 +2,10 @@
 
 `Strings` · `Medium` · [LeetCode #49](https://leetcode.com/problems/group-anagrams/) · **Pattern: Hash map with a letter-count key**
 
+[![Group Anagrams: the lesson, from brute force to optimal](https://img.youtube.com/vi/DD3JS9TruLI/maxresdefault.jpg)](https://youtu.be/DD3JS9TruLI)
+
+▶ **[Watch the lesson](https://youtu.be/DD3JS9TruLI)** · Quick version: **[Short](https://youtube.com/shorts/Nn0fLPQ-xNM)**
+
 > **One-liner:** anagrams have the same letter counts. For each word, count its letters into `freq[26]`, turn the counts into a `key` with `Arrays.toString(freq)`, and add the word to that key's list in `groups`. The map's lists are the answer.
 
 ## Problem
