@@ -2,6 +2,10 @@
 
 `Arrays` · `Hard` · [LeetCode #41](https://leetcode.com/problems/first-missing-positive/) · **Pattern: Cyclic sort (index = value − 1)**
 
+[![First Missing Positive: the lesson, from brute force to optimal](https://img.youtube.com/vi/EjoLzVK-A6g/maxresdefault.jpg)](https://youtu.be/EjoLzVK-A6g)
+
+▶ **[Watch the lesson](https://youtu.be/EjoLzVK-A6g)** · Quick version: **[Short](https://youtube.com/shorts/9Sb3lwoQg30)**
+
 > **One-liner:** the answer is always in `1..n + 1`, so give every value `1..n` its home index `value − 1` by swapping it there, skipping values out of range and values whose home already holds them. Then the first index `i` that doesn't hold `i + 1` gives the answer; if every index does, it's `n + 1`.
 
 ## Problem
