@@ -2,6 +2,10 @@
 
 `Strings` · `Medium` · [LeetCode #5](https://leetcode.com/problems/longest-palindromic-substring/) · **Pattern: Manacher's algorithm (the mirror inside a palindrome)**
 
+[![Longest Palindromic Substring: the lesson, from brute force to optimal](https://img.youtube.com/vi/ciC7nSEt4Ss/maxresdefault.jpg)](https://youtu.be/ciC7nSEt4Ss)
+
+▶ **[Watch the lesson](https://youtu.be/ciC7nSEt4Ss)** · Quick version: **[Short](https://youtube.com/shorts/BDA5Tl1r9sA)**
+
 > **One-liner:** inside a palindrome, the right half mirrors the left half. Walking the centers left to right, a center inside the rightmost palindrome so far starts with its mirror's answer, `radius[mirror]`, capped at that palindrome's edge `right`, and only compares letters past what's known. `right` only moves right, so it's O(n).
 
 ## Problem
