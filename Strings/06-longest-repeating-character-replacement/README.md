@@ -2,6 +2,10 @@
 
 `Strings` · `Medium` · [LeetCode #424](https://leetcode.com/problems/longest-repeating-character-replacement/) · **Pattern: Sliding window + most frequent letter**
 
+[![Longest Repeating Character Replacement: the lesson, from brute force to optimal](https://img.youtube.com/vi/8Xl4ftc0wsE/maxresdefault.jpg)](https://youtu.be/8Xl4ftc0wsE)
+
+▶ **[Watch the lesson](https://youtu.be/8Xl4ftc0wsE)** · Quick version: **[Short](https://youtube.com/shorts/7YUiSJBeQ-g)**
+
 > **One-liner:** grow the window with `right` and count its letters in `freq`. The letters to change are everything except the most common one, `windowLength − maxFreq`. If that's more than `k`, slide the window one step (`left++`) instead of shrinking it; otherwise the window works and is a new `maxLength`.
 
 ## Problem
