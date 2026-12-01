@@ -2,6 +2,10 @@
 
 `Strings` · `Medium` · [LeetCode #647](https://leetcode.com/problems/palindromic-substrings/) · **Pattern: Manacher's algorithm, counting from the radii**
 
+[![Palindromic Substrings: the lesson, from brute force to optimal](https://img.youtube.com/vi/hONaKwpxvVg/maxresdefault.jpg)](https://youtu.be/hONaKwpxvVg)
+
+▶ **[Watch the lesson](https://youtu.be/hONaKwpxvVg)** · Quick version: **[Short](https://youtube.com/shorts/mrTyBD_IAVM)**
+
 > **One-liner:** every palindrome has a center, and the longest one on a center holds all the shorter ones on it: trim a letter off each end and it's still a palindrome. Manacher's algorithm finds the longest one on every center in O(n), as `radius[i]`, and a radius `r` holds `(r + 1) / 2` palindromes. The answer is their sum.
 
 ## Problem
