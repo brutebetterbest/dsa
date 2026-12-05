@@ -2,6 +2,10 @@
 
 `Strings` · `Medium` · [LeetCode #8](https://leetcode.com/problems/string-to-integer-atoi/) · **Pattern: One pass, overflow checked before each step**
 
+[![String to Integer (atoi): the lesson, from brute force to optimal](https://img.youtube.com/vi/y7xdUEWj6Bg/maxresdefault.jpg)](https://youtu.be/y7xdUEWj6Bg)
+
+▶ **[Watch the lesson](https://youtu.be/y7xdUEWj6Bg)** · Quick version: **[Short](https://youtube.com/shorts/OqQA60yDh0I)**
+
 > **One-liner:** skip the leading spaces, read one optional sign, then build the number digit by digit until the first non-digit. Before each `result = result * 10 + digit`, check `result > (Integer.MAX_VALUE − digit) / 10`: if it's true, the number won't fit in an `int`, so return `Integer.MAX_VALUE` (or `Integer.MIN_VALUE` for a `-`) right away.
 
 ## Problem
