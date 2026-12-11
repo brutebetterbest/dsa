@@ -2,6 +2,10 @@
 
 `Strings` · `Hard` · [LeetCode #76](https://leetcode.com/problems/minimum-window-substring/) · **Pattern: Sliding window with a need count**
 
+[![Minimum Window Substring: the lesson, from brute force to optimal](https://img.youtube.com/vi/p2vkH_z5chk/maxresdefault.jpg)](https://youtu.be/p2vkH_z5chk)
+
+▶ **[Watch the lesson](https://youtu.be/p2vkH_z5chk)** · Quick version: **[Short](https://youtube.com/shorts/TkFXVErPBew)**
+
 > **One-liner:** `need[c]` counts how many more of each letter the window still needs, and `matched` how many of t's letters it covers. Grow the window with `right` until `matched == t.length()`, then record it and shrink from `left` while it still covers t. Both ends only move forward, so it's O(m + n).
 
 ## Problem
