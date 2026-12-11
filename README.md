@@ -6,7 +6,7 @@ Every DSA problem, from brute force to the best idea.
 
 Each problem gets a narrated video on [YouTube @brutebetterbestdsa](https://www.youtube.com/@brutebetterbestdsa) that builds the answer the way you'd discover it: start with brute force, see what it wastes, make it better, then land on the optimal idea. This repo holds the Java solution and the revision notes for every problem.
 
-**Solved: 23**
+**Solved: 24**
 
 | Topic | # | Problem | Difficulty | Pattern |
 |---|---|---|---|---|
@@ -33,3 +33,4 @@ Each problem gets a narrated video on [YouTube @brutebetterbestdsa](https://www.
 | [Strings](Strings/) | 08 | [Palindromic Substrings](Strings/08-palindromic-substrings/) | Medium | Manacher's algorithm, counting |
 | [Strings](Strings/) | 09 | [String to Integer (atoi)](Strings/09-string-to-integer-atoi/) | Medium | One pass, overflow checked before each step |
 | [Strings](Strings/) | 10 | [Minimum Window Substring](Strings/10-minimum-window-substring/) | Hard | Sliding window with a need count |
+| [Strings](Strings/) | 11 | [Edit Distance](Strings/11-edit-distance/) | Medium | 2D dynamic programming, kept to one row |
