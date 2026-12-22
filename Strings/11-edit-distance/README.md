@@ -2,6 +2,10 @@
 
 `Strings` · `Medium` · [LeetCode #72](https://leetcode.com/problems/edit-distance/) · **Pattern: 2D dynamic programming, kept to one row**
 
+[![Edit Distance: the lesson, from brute force to optimal](https://img.youtube.com/vi/WUlTozP5CcE/maxresdefault.jpg)](https://youtu.be/WUlTozP5CcE)
+
+▶ **[Watch the lesson](https://youtu.be/WUlTozP5CcE)** · Quick version: **[Short](https://youtube.com/shorts/6i5KVgtDWyg)**
+
 > **One-liner:** `dp[i][j]` is the fewest operations to turn the first `i` letters of `word1` into the first `j` of `word2`. If the last letters match, it's the diagonal `dp[i - 1][j - 1]` for free; if not, it's 1 + the smallest of delete (`up`), insert (`left`) and replace (`diagonal`). Each row only reads the row above, so one row of the shorter word's length is enough: O(m·n) time, O(min(m, n)) space.
 
 ## Problem
