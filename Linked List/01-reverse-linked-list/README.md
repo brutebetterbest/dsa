@@ -65,34 +65,13 @@ Before each step, the nodes behind `current` are already reversed, with `prev` a
 - **Start `prev` at null,** so the old head, now the tail, points at nothing. Otherwise the list loops.
 - **Empty or one-node list:** the loop runs zero or one time, and the answer comes out right with no special case.
 
-<details>
-<summary><b>The follow-up: recursively</b> · O(n) time · O(n) space for the call stack</summary>
-
-Reverse everything after `head`; then the node after `head` points back at `head`, and `head` becomes the tail. Each call waits on the stack, so this uses O(n) space, and 5000 nodes is 5000 calls deep.
-
-```java
-class Solution {
-    public ListNode reverseList(ListNode head) {
-        if (head == null || head.next == null) {
-            return head;    // an empty or one-node list is already reversed
-        }
-        ListNode newHead = reverseList(head.next);    // reverse everything after head
-        head.next.next = head;    // the node after head points back at it
-        head.next = null;         // head is now the tail
-        return newHead;
-    }
-}
-```
-
-</details>
-
 ## Complexity
 
 | Approach | Time | Space |
 |---|---|---|
 | Brute force: remember every node | O(n) | O(n): the list of nodes |
 | **Optimal: flip the pointers in one pass** (my solution) | **O(n)**: each node is visited once | **O(1)**: `prev`, `current`, `next` |
-| Recursive (the follow-up) | O(n) | O(n): the call stack |
+| Recursive (another approach, below) | O(n) | O(n): the call stack |
 
 ## Recognize it next time
 
@@ -114,6 +93,25 @@ class Solution {
             current = next;
         }
         return prev;
+    }
+}
+```
+
+## Another approach: recursion · [`ReverseLinkedListRecursive.java`](ReverseLinkedListRecursive.java)
+
+LeetCode's follow-up. Reverse everything after `head` first; then the node after `head` points back at it, and `head` becomes the tail. The same flip as the loop, done on the way back from the calls. It's O(n) time, but each call waits on the stack, so it's O(n) space: a 5000-node list is 5000 calls deep.
+
+```java
+class Solution {
+    public ListNode reverseList(ListNode head) {
+        if (head == null || head.next == null) {
+            return head;    // an empty or one-node list is already reversed
+        }
+        ListNode newHead = reverseList(head.next);    // reverse everything after head
+        head.next.next = head;    // the node after head points back at it
+        head.next = null;         // head is now the tail
+
+        return newHead;
     }
 }
 ```
