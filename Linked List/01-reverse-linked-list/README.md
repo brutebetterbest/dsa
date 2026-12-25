@@ -2,6 +2,10 @@
 
 `Linked List` · `Easy` · [LeetCode #206](https://leetcode.com/problems/reverse-linked-list/) · **Pattern: Three pointers (prev, current, next)**
 
+[![Reverse Linked List: the lesson, from brute force to optimal](https://img.youtube.com/vi/ml0vOXT29u4/maxresdefault.jpg)](https://youtu.be/ml0vOXT29u4)
+
+▶ **[Watch the lesson](https://youtu.be/ml0vOXT29u4)** · Quick version: **[Short](https://youtube.com/shorts/8e124KkXVBo)**
+
 > **One-liner:** walk the list once with `prev` and `current`. At each node, save `next = current.next` first, then point `current.next` back at `prev`, and step both forward. When `current` falls off the end, `prev` is the new head. O(n) time, O(1) space.
 
 ## Problem
