@@ -5,3 +5,4 @@ Each problem folder has the approach, edge cases and my Java solution, with its 
 | # | Problem | Difficulty | Pattern | One-liner |
 |---|---|---|---|---|
 | 01 | [Reverse Linked List](01-reverse-linked-list/) | Easy | Three pointers (prev, current, next) | Save `next = current.next`, flip `current.next = prev`, step `prev = current`, `current = next`; when `current` is null, `prev` is the new head |
+| 02 | [Merge Two Sorted Lists](02-merge-two-sorted-lists/) | Easy | Dummy node + tail, take the smaller front node | `dummy` placeholder, `tail` on it; while both lists have nodes, hang the smaller front (`<=` takes `list1`) on `tail` and step; attach the leftover; return `dummy.next` |
