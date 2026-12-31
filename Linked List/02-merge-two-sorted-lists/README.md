@@ -2,6 +2,10 @@
 
 `Linked List` · `Easy` · [LeetCode #21](https://leetcode.com/problems/merge-two-sorted-lists/) · **Pattern: Dummy node + tail, take the smaller front node**
 
+[![Merge Two Sorted Lists: the lesson, from brute force to optimal](https://img.youtube.com/vi/_3e7uTH-KCs/maxresdefault.jpg)](https://youtu.be/_3e7uTH-KCs)
+
+▶ **[Watch the lesson](https://youtu.be/_3e7uTH-KCs)** · Quick version: **[Short](https://youtube.com/shorts/gRLtUUj6SYA)**
+
 > **One-liner:** start with a `dummy` node and a `tail` on it. While both lists have nodes, hang the smaller front node on `tail`, move that list forward, and move `tail` forward. When one list runs out, hang the rest of the other one on `tail` in one step. Return `dummy.next`. O(m + n) time, O(1) space.
 
 ## Problem
