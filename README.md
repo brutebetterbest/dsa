@@ -6,7 +6,7 @@ Every DSA problem, from brute force to the best idea.
 
 Each problem gets a narrated video on [YouTube @brutebetterbestdsa](https://www.youtube.com/@brutebetterbestdsa) that builds the answer the way you'd discover it: start with brute force, see what it wastes, make it better, then land on the optimal idea. This repo holds the Java solution and the revision notes for every problem.
 
-**Solved: 27**
+**Solved: 28**
 
 | Topic | # | Problem | Difficulty | Pattern |
 |---|---|---|---|---|
@@ -37,3 +37,4 @@ Each problem gets a narrated video on [YouTube @brutebetterbestdsa](https://www.
 | [Linked List](Linked%20List/) | 01 | [Reverse Linked List](Linked%20List/01-reverse-linked-list/) | Easy | Three pointers (prev, current, next) |
 | [Linked List](Linked%20List/) | 02 | [Merge Two Sorted Lists](Linked%20List/02-merge-two-sorted-lists/) | Easy | Dummy node + tail, take the smaller front node |
 | [Linked List](Linked%20List/) | 03 | [Linked List Cycle](Linked%20List/03-linked-list-cycle/) | Easy | Floyd's cycle detection (slow and fast pointers) |
+| [Linked List](Linked%20List/) | 04 | [Middle of the Linked List](Linked%20List/04-middle-of-the-linked-list/) | Easy | Slow and fast pointers |
