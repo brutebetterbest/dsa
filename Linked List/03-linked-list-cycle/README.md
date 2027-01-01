@@ -2,6 +2,10 @@
 
 `Linked List` · `Easy` · [LeetCode #141](https://leetcode.com/problems/linked-list-cycle/) · **Pattern: Floyd's cycle detection (slow and fast pointers)**
 
+[![Linked List Cycle: the lesson, from brute force to optimal](https://img.youtube.com/vi/0NTJmd6JdLY/maxresdefault.jpg)](https://youtu.be/0NTJmd6JdLY)
+
+▶ **[Watch the lesson](https://youtu.be/0NTJmd6JdLY)** · Quick version: **[Short](https://youtube.com/shorts/hzMWAE3-E64)**
+
 > **One-liner:** start `slow` and `fast` at the head. Each step, `slow` moves one node and `fast` moves two. If `fast` falls off the end, there's no loop. If there is a loop, `fast` gains one node on `slow` every step inside it, so it catches `slow` from behind: `slow == fast` means a cycle. O(n) time, O(1) space.
 
 ## Problem
