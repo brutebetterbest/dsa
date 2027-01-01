@@ -2,6 +2,10 @@
 
 `Linked List` · `Easy` · [LeetCode #876](https://leetcode.com/problems/middle-of-the-linked-list/) · **Pattern: Slow and fast pointers**
 
+[![Middle of the Linked List: the lesson, from brute force to optimal](https://img.youtube.com/vi/-mgH0z0tKZk/maxresdefault.jpg)](https://youtu.be/-mgH0z0tKZk)
+
+▶ **[Watch the lesson](https://youtu.be/-mgH0z0tKZk)** · Quick version: **[Short](https://youtube.com/shorts/nrZwLSHT5GY)**
+
 > **One-liner:** start `slow` and `fast` at the head. Each step, `slow` moves one node and `fast` moves two. When `fast` runs out of room (`fast` or `fast.next` is null), `slow` has covered half the list: it's on the middle, the second middle on an even length. O(n) time, O(1) space, one pass.
 
 ## Problem
